@@ -1,0 +1,13 @@
+# Block all machine learning weights
+*.pth
+*.pt
+
+# Block all compressed or raw data files
+*.h5
+*.zip
+*.z01
+
+# Block Python system artifacts
+__pycache__/
+*.pyc
+.DS_Store
